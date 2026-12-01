@@ -60,10 +60,10 @@ O scan cobriu somente as portas TCP de 10 a 800, conforme o comando utilizado. O
 
 **Teste FTP com Medusa**
 
-O servico FTP foi identificado na porta 21. Em 2026-12-01, foi executado um teste com tres nomes de usuario e quatro senhas, apenas contra o alvo autorizado:
+O servico FTP foi identificado na porta 21. Em 2026-12-01, foi executado um teste com tres nomes de usuario e quatro senhas, apenas contra o alvo autorizado. Na execucao original, `users.txt` continha esses tres nomes; a lista foi preservada como `ftp-users.txt` para reproduzir esse resultado. A atualizacao posterior de `users.txt` nao altera o log historico:
 
 ```bash
-medusa -h 192.168.56.102 -U ~/wordlists/users.txt -P ~/wordlists/passwords.txt -M ftp -t 1 > medusa-ftp.log 2>&1
+medusa -h 192.168.56.102 -U ~/wordlists/ftp-users.txt -P ~/wordlists/passwords.txt -M ftp -t 1 > medusa-ftp.log 2>&1
 grep 'ACCOUNT FOUND' medusa-ftp.log
 ```
 
@@ -96,7 +96,7 @@ Essa enumeracao confirma que os nomes existem na base de contas consultada, mas 
 O password spraying foi executado com uma unica senha contra sete nomes de usuario. No Kali, o arquivo `users.txt` usado no teste continha `msfadmin`, `test`, `usuario_teste`, `games`, `nobody`, `user` e `root`; a lista equivalente foi guardada neste repositorio como `wordlists/smb-users.txt`. A senha de teste foi `msfadmin`, registrada em `wordlists/spray.txt`.
 
 ```bash
-medusa -h 192.168.56.102 -U ~/wordlists/users.txt -P ~/wordlists/spray.txt -M smbnt -t 1 > ~/medusa-smb.log 2>&1
+medusa -h 192.168.56.102 -U ~/wordlists/smb-users.txt -P ~/wordlists/spray.txt -M smbnt -t 1 > ~/medusa-smb.log 2>&1
 grep 'ACCOUNT FOUND' ~/medusa-smb.log
 ```
 
@@ -161,7 +161,7 @@ Executar `grep` em paralelo com o redirecionamento pode fazer o arquivo ainda na
 
 **Wordlists**
 
-As listas pequenas em `wordlists/` contem dados ficticios de laboratorio. Elas nao sao abrangentes, nao devem conter credenciais pessoais e nao devem ser usadas contra sistemas externos.
+As listas pequenas em `wordlists/` contem dados ficticios de laboratorio. Elas nao sao abrangentes, nao devem conter credenciais pessoais e nao devem ser usadas contra sistemas externos. `users.txt` e a lista de trabalho atualizada; os arquivos `ftp-users.txt`, `smb-users.txt` e `dvwa-users.txt` preservam as listas correspondentes a cada cenario, para que cada log possa ser relacionado a sua execucao original.
 
 Os arquivos deste repositorio ficam no sistema onde o projeto esta aberto; eles nao aparecem automaticamente dentro da VM Kali. Transfira a pasta `wordlists/` para o Kali (por uma pasta compartilhada do VirtualBox, por exemplo) ou recrie as listas diretamente nele. Se os arquivos estiverem no diretorio atual do projeto dentro do Kali, o comando FTP acima pode usar `wordlists/passwords.txt`.
 
@@ -169,7 +169,7 @@ Para recriar as listas diretamente no Kali:
 
 ```bash
 mkdir -p wordlists
-printf 'msfadmin\ntest\nusuario_teste\n' > wordlists/users.txt
+printf 'msfadmin\ntest\nusuario_teste\n' > wordlists/ftp-users.txt
 printf 'senha_incorreta\npassword\n123456\nmsfadmin\n' > wordlists/passwords.txt
 printf 'msfadmin\ntest\nusuario_teste\ngames\nnobody\nuser\nroot\n' > wordlists/smb-users.txt
 printf 'msfadmin\n' > wordlists/spray.txt
