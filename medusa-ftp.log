@@ -1,0 +1,15 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-12-01 14:12:58 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: msfadmin (1 of 3, 0 complete) Password: senha_incorreta (1 of 4 complete)
+2026-12-01 14:13:01 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: msfadmin (1 of 3, 0 complete) Password: password (2 of 4 complete)
+2026-12-01 14:13:04 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: msfadmin (1 of 3, 0 complete) Password: 123456 (3 of 4 complete)
+2026-12-01 14:13:04 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: msfadmin (1 of 3, 0 complete) Password: msfadmin (4 of 4 complete)
+2026-12-01 14:13:04 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS]
+2026-12-01 14:13:08 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: test (2 of 3, 1 complete) Password: senha_incorreta (1 of 4 complete)
+2026-12-01 14:13:11 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: test (2 of 3, 1 complete) Password: password (2 of 4 complete)
+2026-12-01 14:13:14 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: test (2 of 3, 1 complete) Password: 123456 (3 of 4 complete)
+2026-12-01 14:13:17 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: test (2 of 3, 1 complete) Password: msfadmin (4 of 4 complete)
+2026-12-01 14:13:20 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: usuario_teste (3 of 3, 2 complete) Password: senha_incorreta (1 of 4 complete)
+2026-12-01 14:13:24 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: usuario_teste (3 of 3, 2 complete) Password: password (2 of 4 complete)
+2026-12-01 14:13:27 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: usuario_teste (3 of 3, 2 complete) Password: 123456 (3 of 4 complete)
+2026-12-01 14:13:30 ACCOUNT CHECK: [ftp] Host: 192.168.56.102 (1 of 1, 0 complete) User: usuario_teste (3 of 3, 2 complete) Password: msfadmin (4 of 4 complete)

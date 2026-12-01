@@ -1,0 +1,8 @@
+msfadmin
+test
+usuario_teste
+games
+nobody
+user
+root
+admin

@@ -1,0 +1,10 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: msfadmin (1 of 7, 0 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT FOUND: [smbnt] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: test (2 of 7, 1 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: usuario_teste (3 of 7, 2 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: games (4 of 7, 3 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: nobody (5 of 7, 4 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: user (6 of 7, 5 complete) Password: msfadmin (1 of 1 complete)
+2026-12-01 14:40:54 ACCOUNT CHECK: [smbnt] Host: 192.168.56.102 (1 of 1, 0 complete) User: root (7 of 7, 6 complete) Password: msfadmin (1 of 1 complete)
